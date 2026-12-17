@@ -1,0 +1,2 @@
+# すべてのファイル変更（特に Cargo.toml / build.rs / scripts / .github）に対しオーナーレビューを必須化
+* @2423gen-stack

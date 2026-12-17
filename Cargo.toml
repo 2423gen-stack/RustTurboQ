@@ -1,0 +1,20 @@
+[package]
+name = "rust-turboq"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/2423gen-stack/RustTurboQ"
+readme = "README.md"
+description = "Drop-in RUSTC_WRAPPER accelerator with semantic-equivalence caching, dynamic CGU tuning, fast linker boost, and dual human/LLM diagnostics"
+
+[lib]
+name = "turboq"
+path = "src/lib.rs"
+
+[[bin]]
+name = "turboq-wrapper"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

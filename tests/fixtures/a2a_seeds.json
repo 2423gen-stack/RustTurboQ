@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Valid Program 1",
+        "expect_ok": true,
+        "code": "fn main() {\n    let x = 5;\n    println!(\"{}\", x);\n}"
+    },
+    {
+        "name": "Valid Program 2",
+        "expect_ok": true,
+        "code": "fn main() {\n    let mut x = 5;\n    x += 1;\n    println!(\"{}\", x);\n}"
+    },
+    {
+        "name": "Compile-Error Program 1",
+        "expect_ok": false,
+        "code": "fn main() {\n    let x = 5;\n    println!(\"{}\", x);\n    x += 1;\n}"
+    },
+    {
+        "name": "Compile-Error Program 2",
+        "expect_ok": false,
+        "code": "fn main() {\n    let x = 5;\n    let y = x as String;\n    println!(\"{}\", y);\n}"
+    }
+]
